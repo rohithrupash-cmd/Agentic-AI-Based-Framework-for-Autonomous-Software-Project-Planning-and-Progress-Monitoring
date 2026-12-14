@@ -1,0 +1,200 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+4 0 obj
+<< /Length 4509 >>
+stream
+BT /F2 16 Tf 48 790 Td (Agentic AI Project Planner & Monitor -- PPL Project Report) Tj ET
+BT /F2 16 Tf 48 769 Td (& Viva Guide) Tj ET
+BT /F1 10 Tf 48 742 Td (Domain: AI/ML Platform | Tech Stack: Python 3.12, SQLite, Multi-Agent CPM Engine,) Tj ET
+BT /F1 10 Tf 48 729 Td (React/HTML5, SVG Analytics | Status: At Risk \(Sprint Day 6\)) Tj ET
+BT /F1 10 Tf 48 712 Td (Completion: 9.1% \(5/55 Story Points\) | SPI: 0.41 | Risk Score: 86/100 | Critical Path:) Tj ET
+BT /F1 10 Tf 48 699 Td (17 days) Tj ET
+BT /F2 12 Tf 48 676 Td (1. Abstract) Tj ET
+BT /F1 10 Tf 48 660 Td (This PPL project, 'Agentic AI Project Planner & Monitor', applies an Agentic AI-Based) Tj ET
+BT /F1 10 Tf 48 647 Td (Framework for Autonomous Software Project Planning and Progress Monitoring to the AI/ML) Tj ET
+BT /F1 10 Tf 48 634 Td (Platform domain using Python 3.12, SQLite, Multi-Agent CPM Engine, React/HTML5, SVG) Tj ET
+BT /F1 10 Tf 48 621 Td (Analytics. Instead of passive manual tracking, five collaborating agents \(ReqAgent,) Tj ET
+BT /F1 10 Tf 48 608 Td (PlannerAgent, AllocatorAgent, MonitorAgent, and ReplanAgent\) decompose the project goal) Tj ET
+BT /F1 10 Tf 48 595 Td (into 10 DAG-scheduled tasks \(55 story points across 3 sprints of 7 days each\), compute a) Tj ET
+BT /F1 10 Tf 48 582 Td (17-day Critical Path \(T-01, T-03, T-04, T-05, T-07, T-08, T-09\), balance load across 5) Tj ET
+BT /F1 10 Tf 48 569 Td (engineers, and autonomously detect and mitigate execution blockers.) Tj ET
+BT /F2 12 Tf 48 546 Td (2. Problem Statement) Tj ET
+BT /F1 10 Tf 48 530 Td (Building 'Agentic AI Project Planner & Monitor' requires coordinating 10 interdependent) Tj ET
+BT /F1 10 Tf 48 517 Td (tasks across 5 specialized roles. Conventional project trackers record task changes) Tj ET
+BT /F1 10 Tf 48 504 Td (passively and require manual Critical Path recalculation whenever slippage or blockers) Tj ET
+BT /F1 10 Tf 48 491 Td (arise, while single-prompt LLM plans lack dependency invariants and continuous) Tj ET
+BT /F1 10 Tf 48 478 Td (monitoring. Our framework closes this loop by pairing topological CPM graph scheduling) Tj ET
+BT /F1 10 Tf 48 465 Td (with autonomous risk detection and re-planning.) Tj ET
+BT /F2 12 Tf 48 442 Td (3. Core Objectives) Tj ET
+BT /F1 10 Tf 56 426 Td (- Parse the 'Agentic AI Project Planner & Monitor' specification into structured) Tj ET
+BT /F1 10 Tf 56 413 Td (  AI/ML Platform epics and 10 WBS tasks.) Tj ET
+BT /F1 10 Tf 56 398 Td (- Construct a dependency DAG and compute exact ES/EF/LS/LF schedules with a 17-day) Tj ET
+BT /F1 10 Tf 56 385 Td (  Critical Path.) Tj ET
+BT /F1 10 Tf 56 370 Td (- Balance 55 story points across 5 engineers \(Aarav Sharma \(Backend Engineer\), Priya) Tj ET
+BT /F1 10 Tf 56 357 Td (  Nair \(Frontend Engineer\), Rohan Verma \(AI/ML Engineer\), Sneha Kulkarni \(DevOps &) Tj ET
+BT /F1 10 Tf 56 344 Td (  Cloud\), Kabir Mehta \(QA & Security\)\).) Tj ET
+BT /F1 10 Tf 56 329 Td (- Continuously evaluate Earned Value \(EV\), Planned Value \(PV\), SPI \(currently 0.41\),) Tj ET
+BT /F1 10 Tf 56 316 Td (  and Risk Score \(currently 86/100\).) Tj ET
+BT /F1 10 Tf 56 301 Td (- Autonomously unblock stalled critical tasks, rebalance capacity, and recompute the) Tj ET
+BT /F1 10 Tf 56 288 Td (  Critical Path on anomalies.) Tj ET
+BT /F2 12 Tf 48 267 Td (4. Multi-Agent Architecture & Mathematical Model) Tj ET
+BT /F1 10 Tf 56 251 Td (- ReqAgent: Parses SRS prompt & tech stack into domain, epics, and feature modules.) Tj ET
+BT /F1 10 Tf 56 236 Td (- PlannerAgent: Runs Kahn's Topological Sort + CPM Forward/Backward passes \(ES, EF,) Tj ET
+BT /F1 10 Tf 56 223 Td (  LS, LF, Slack\).) Tj ET
+BT /F1 10 Tf 56 208 Td (- AllocatorAgent: Balances story points across team roles using affinity + min-) Tj ET
+BT /F1 10 Tf 56 195 Td (  utilization heuristic.) Tj ET
+BT /F1 10 Tf 56 180 Td (- MonitorAgent: Evaluates Earned Value \(EV = Done + 0.35*InProgress\), SPI = EV/PV,) Tj ET
+BT /F1 10 Tf 56 167 Td (  and Risk Score.) Tj ET
+BT /F1 10 Tf 56 152 Td (- ReplanAgent: Mitigates blocked tasks, rebalances load, fast-tracks critical tasks,) Tj ET
+BT /F1 10 Tf 56 139 Td (  and re-runs CPM.) Tj ET
+BT /F2 12 Tf 48 118 Td (5. Team Allocation) Tj ET
+BT /F1 10 Tf 56 102 Td (- Aarav Sharma \(Backend Engineer\): 10/21 story points) Tj ET
+BT /F1 10 Tf 56 87 Td (- Priya Nair \(Frontend Engineer\): 13/21 story points) Tj ET
+BT /F1 10 Tf 56 72 Td (- Rohan Verma \(AI/ML Engineer\): 13/21 story points) Tj ET
+BT /F1 8 Tf 48 28 Td (AgenticPM - PPL Project Report & Viva Guide | Page 1 of 3) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4578 >>
+stream
+BT /F1 10 Tf 56 790 Td (- Sneha Kulkarni \(DevOps & Cloud\): 6/21 story points) Tj ET
+BT /F1 10 Tf 56 775 Td (- Kabir Mehta \(QA & Security\): 13/21 story points) Tj ET
+BT /F2 12 Tf 48 754 Td (6. Work Breakdown Structure \(WBS\) & Critical Path) Tj ET
+BT /F1 10 Tf 56 738 Td (- T-01 | Architecture & Data Spec | 5 pts | D0-D2 | CRITICAL | Rohan Verma | Done) Tj ET
+BT /F1 10 Tf 56 723 Td (- T-02 | Repo, CI/CD & Container Setup | 3 pts | D2-D4 | Slack 4d | Sneha Kulkarni |) Tj ET
+BT /F1 10 Tf 56 710 Td (  Review) Tj ET
+BT /F1 10 Tf 56 695 Td (- T-03 | Data Ingestion & Cleaning Pipeline | 8 pts | D2-D4 | CRITICAL | Rohan Verma) Tj ET
+BT /F1 10 Tf 56 682 Td (  | Review) Tj ET
+BT /F1 10 Tf 56 667 Td (- T-06 | Interactive Telemetry & Control Dashboard | 8 pts | D2-D5 | Slack 6d |) Tj ET
+BT /F1 10 Tf 56 654 Td (  Priya Nair | Review) Tj ET
+BT /F1 10 Tf 56 639 Td (- T-10 | Implement Kanban Board Module | 5 pts | D2-D4 | Slack 9d | Aarav Sharma |) Tj ET
+BT /F1 10 Tf 56 626 Td (  Review) Tj ET
+BT /F1 10 Tf 56 611 Td (- T-04 | Model Training & Evaluation Engine | 8 pts | D4-D8 | CRITICAL | Kabir Mehta) Tj ET
+BT /F1 10 Tf 56 598 Td (  | Backlog) Tj ET
+BT /F1 10 Tf 56 583 Td (- T-05 | FastAPI Inference & Orchestration API | 5 pts | D8-D11 | CRITICAL | Aarav) Tj ET
+BT /F1 10 Tf 56 570 Td (  Sharma | Backlog) Tj ET
+BT /F1 10 Tf 56 555 Td (- T-07 | Frontend-Backend Real-Time Integration | 5 pts | D11-D13 | CRITICAL | Priya) Tj ET
+BT /F1 10 Tf 56 542 Td (  Nair | Backlog) Tj ET
+BT /F1 10 Tf 56 527 Td (- T-08 | Auth, Rate Limiting & Automated Test Suite | 5 pts | D13-D15 | CRITICAL |) Tj ET
+BT /F1 10 Tf 56 514 Td (  Kabir Mehta | Backlog) Tj ET
+BT /F1 10 Tf 56 499 Td (- T-09 | Production Deployment & Monitoring | 3 pts | D15-D17 | CRITICAL | Sneha) Tj ET
+BT /F1 10 Tf 56 486 Td (  Kulkarni | Backlog) Tj ET
+BT /F2 12 Tf 48 465 Td (7. Step-by-Step PPL Demo & Presentation Guide) Tj ET
+BT /F2 10 Tf 48 446 Td (Step 1: Introduce Problem & Architecture \(1 min\)) Tj ET
+BT /F1 10 Tf 56 433 Td (Open the 'Agent Architecture & Logs' tab and explain how 'Agentic AI Project Planner &) Tj ET
+BT /F1 10 Tf 56 420 Td (Monitor' uses a 5-agent closed loop \(ReqAgent -> PlannerAgent -> AllocatorAgent ->) Tj ET
+BT /F1 10 Tf 56 407 Td (MonitorAgent -> ReplanAgent\) instead of static tracking.) Tj ET
+BT /F2 10 Tf 48 387 Td (Step 2: Show Project Plan & Critical Path \(1 min\)) Tj ET
+BT /F1 10 Tf 56 374 Td (Open 'Gantt & Critical Path' to show the 7 zero-slack critical tasks \(T-01, T-03,) Tj ET
+BT /F1 10 Tf 56 361 Td (T-04, T-05, T-07, T-08, T-09\) spanning 17 days versus 3 float tasks.) Tj ET
+BT /F2 10 Tf 48 341 Td (Step 3: Demonstrate Live Telemetry & Kanban \(1 min\)) Tj ET
+BT /F1 10 Tf 56 328 Td (Show 'Command Dashboard' \(Completion 9.1%, SPI 0.41, Risk 86/100\) and move a task in) Tj ET
+BT /F1 10 Tf 56 315 Td ('Kanban Execution' to prove live KPI updates.) Tj ET
+BT /F2 10 Tf 48 295 Td (Step 4: Trigger Autonomous Blocker Recovery \(1 min\)) Tj ET
+BT /F1 10 Tf 56 282 Td (Click 'Inject Blocker' \(or point to T-01\) to show MonitorAgent raising a Risk Alert,) Tj ET
+BT /F1 10 Tf 56 269 Td (then click 'Autonomous Re-Plan' to show ReplanAgent self-healing the schedule.) Tj ET
+BT /F2 10 Tf 48 249 Td (Step 5: Generate a Fresh Project Live \(30 sec\)) Tj ET
+BT /F1 10 Tf 56 236 Td (Open 'AI Project Generator' and run a prompt or preset to prove the 5-agent pipeline) Tj ET
+BT /F1 10 Tf 56 223 Td (works for any software domain.) Tj ET
+BT /F2 12 Tf 48 200 Td (8. Project-Specific Viva Voce Questions & Model Answers) Tj ET
+BT /F2 10 Tf 48 181 Td (Q1. What is the main objective of 'Agentic AI Project Planner & Monitor' and why) Tj ET
+BT /F2 10 Tf 48 168 Td (does it fit the AI/ML Platform domain?) Tj ET
+BT /F1 10 Tf 56 155 Td ('Agentic AI Project Planner & Monitor' addresses Build an autonomous multi-agent AI) Tj ET
+BT /F1 10 Tf 56 142 Td (system that decomposes software requirements into WBS tasks, computes critical paths,) Tj ET
+BT /F1 10 Tf 56 129 Td (balances team capacity, tracks real-time progress with Kanban & Gantt charts, and) Tj ET
+BT /F1 10 Tf 56 116 Td (autonomously re-plans when blockers or schedule slippage occur. Using the Agentic AI) Tj ET
+BT /F1 10 Tf 56 103 Td (Framework, ReqAgent classifies the project as AI/ML Platform, extracts domain epics,) Tj ET
+BT /F1 10 Tf 56 90 Td (and feeds PlannerAgent to produce 10 structured tasks tailored to Python 3.12, SQLite,) Tj ET
+BT /F1 10 Tf 56 77 Td (Multi-Agent CPM Engine, React/HTML5, SVG Analytics.) Tj ET
+BT /F1 8 Tf 48 28 Td (AgenticPM - PPL Project Report & Viva Guide | Page 2 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4683 >>
+stream
+BT /F2 10 Tf 48 787 Td (Q2. Why is this an 'Agentic AI' framework rather than a standard Kanban or CRUD) Tj ET
+BT /F2 10 Tf 48 774 Td (web app?) Tj ET
+BT /F1 10 Tf 56 761 Td (Each stage is owned by an autonomous goal-driven agent that logs an explicit Thought) Tj ET
+BT /F1 10 Tf 56 748 Td (-> Action -> Observation trace. Unlike a passive CRUD dashboard, MonitorAgent) Tj ET
+BT /F1 10 Tf 56 735 Td (continuously evaluates SPI and critical blockers, and ReplanAgent autonomously mutates) Tj ET
+BT /F1 10 Tf 56 722 Td (task assignments, mitigates blockers, and recomputes the project DAG without human) Tj ET
+BT /F1 10 Tf 56 709 Td (intervention.) Tj ET
+BT /F2 10 Tf 48 689 Td (Q3. Which tasks form the Critical Path in 'Agentic AI Project Planner & Monitor') Tj ET
+BT /F2 10 Tf 48 676 Td (and how did the system compute them?) Tj ET
+BT /F1 10 Tf 56 663 Td (PlannerAgent runs Kahn's Topological Sort followed by Forward Pass \(ES, EF\) and) Tj ET
+BT /F1 10 Tf 56 650 Td (Backward Pass \(LS, LF\). Tasks with Slack = LS - ES = 0 form the 17-day Critical Path:) Tj ET
+BT /F1 10 Tf 56 637 Td (T-01 \(Architecture & Data Spec\) -> T-03 \(Data Ingestion & Cleaning Pipeline\) -> T-04) Tj ET
+BT /F1 10 Tf 56 624 Td (\(Model Training & Evaluation Engine\) -> T-05 \(FastAPI Inference & Orchestration API\)) Tj ET
+BT /F1 10 Tf 56 611 Td (-> T-07 \(Frontend-Backend Real-Time Integration\) -> T-08 \(Auth, Rate Limiting &) Tj ET
+BT /F1 10 Tf 56 598 Td (Automated Test Suite\) -> T-09 \(Production Deployment & Monitoring\). Any delay on these) Tj ET
+BT /F1 10 Tf 56 585 Td (7 tasks directly delays final delivery.) Tj ET
+BT /F2 10 Tf 48 565 Td (Q4. How did AllocatorAgent distribute work across your 5-member team?) Tj ET
+BT /F1 10 Tf 56 552 Td (AllocatorAgent matches each task's required engineering role against available roles) Tj ET
+BT /F1 10 Tf 56 539 Td (\(Aarav Sharma \(Backend Engineer\), Priya Nair \(Frontend Engineer\), Rohan Verma \(AI/ML) Tj ET
+BT /F1 10 Tf 56 526 Td (Engineer\), Sneha Kulkarni \(DevOps & Cloud\), Kabir Mehta \(QA & Security\)\) and selects) Tj ET
+BT /F1 10 Tf 56 513 Td (the engineer with role affinity and minimum current utilization ratio \(assigned_points) Tj ET
+BT /F1 10 Tf 56 500 Td (/ capacity_points\), balancing 55 total story points fairly.) Tj ET
+BT /F2 10 Tf 48 480 Td (Q5. How do you interpret this project's current SPI \(0.41\) and Risk Score) Tj ET
+BT /F2 10 Tf 48 467 Td (\(86/100\)?) Tj ET
+BT /F1 10 Tf 56 454 Td (Schedule Performance Index is computed as SPI = EV / PV, where Earned Value EV =) Tj ET
+BT /F1 10 Tf 56 441 Td (Done_Points + 0.35 * InProgress_Points. At Sprint Day 6, 'Agentic AI Project Planner &) Tj ET
+BT /F1 10 Tf 56 428 Td (Monitor' has 5/55 story points done \(SPI = 0.41, Risk = 86/100, Status = 'At Risk'\).) Tj ET
+BT /F1 10 Tf 56 415 Td (An SPI below 0.85 or a blocked critical task automatically triggers a MonitorAgent) Tj ET
+BT /F1 10 Tf 56 402 Td (risk alert.) Tj ET
+BT /F2 10 Tf 48 382 Td (Q6. What exact autonomous actions does ReplanAgent take when a blocker occurs?) Tj ET
+BT /F1 10 Tf 56 369 Td (When a task \(such as T-01\) is blocked, ReplanAgent isolates the blocker via a parallel) Tj ET
+BT /F1 10 Tf 56 356 Td (interface workaround, reassigns it to the least-loaded engineer, rebalances overloaded) Tj ET
+BT /F1 10 Tf 56 343 Td (team members, fast-tracks eligible critical tasks, resolves the alert, and recomputes) Tj ET
+BT /F1 10 Tf 56 330 Td (CPM.) Tj ET
+BT /F2 10 Tf 48 310 Td (Q7. Why did you choose Python 3.12, SQLite, Multi-Agent CPM Engine, React/HTML5,) Tj ET
+BT /F2 10 Tf 48 297 Td (SVG Analytics / Python + SQLite for this implementation?) Tj ET
+BT /F1 10 Tf 56 284 Td (The framework uses a lightweight Python REST backend, persistent SQLite storage for) Tj ET
+BT /F1 10 Tf 56 271 Td (projects, tasks, burndown snapshots, and agent traces, plus a zero-dependency) Tj ET
+BT /F1 10 Tf 56 258 Td (interactive SPA frontend \(HTML5/CSS3/ES6 + SVG charts\) so the entire multi-agent) Tj ET
+BT /F1 10 Tf 56 245 Td (system runs reliably offline or online during live evaluation.) Tj ET
+BT /F2 10 Tf 48 225 Td (Q8. What are the limitations and future enhancements of this framework?) Tj ET
+BT /F1 10 Tf 56 212 Td (Currently, ReqAgent uses deterministic domain blueprints + keyword extraction and) Tj ET
+BT /F1 10 Tf 56 199 Td (simulated sprint ticks for repeatable demos. In production, ReqAgent can plug into an) Tj ET
+BT /F1 10 Tf 56 186 Td (LLM API \(e.g., Gemini/OpenAI\) for arbitrary SRS parsing, while MonitorAgent can ingest) Tj ET
+BT /F1 10 Tf 56 173 Td (real GitHub PR, CI/CD, and Jira webhooks.) Tj ET
+BT /F1 8 Tf 48 28 Td (AgenticPM - PPL Project Report & Viva Guide | Page 3 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000223 00000 n 
+0000004784 00000 n 
+0000004920 00000 n 
+0000009550 00000 n 
+0000009686 00000 n 
+0000014421 00000 n 
+0000014557 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
+startxref
+14607
+%%EOF

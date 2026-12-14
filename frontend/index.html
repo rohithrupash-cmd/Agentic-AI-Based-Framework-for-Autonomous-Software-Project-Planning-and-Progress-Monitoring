@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgenticPM — Autonomous AI Project Planning &amp; Monitoring</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">AI</div>
+        <div>
+          <div class="brand-title">AgenticPM</div>
+          <div class="brand-sub">Autonomous Planning OS</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <label class="sidebar-label" for="projectSelect">Active Project</label>
+        <select id="projectSelect" class="project-select"></select>
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-dot"></span> Command Dashboard
+        </button>
+        <button class="nav-item" data-view="generator">
+          <span class="nav-dot"></span> AI Project Generator
+        </button>
+        <button class="nav-item" data-view="kanban">
+          <span class="nav-dot"></span> Kanban Execution
+        </button>
+        <button class="nav-item" data-view="gantt">
+          <span class="nav-dot"></span> Gantt &amp; Critical Path
+        </button>
+        <button class="nav-item" data-view="agents">
+          <span class="nav-dot"></span> Agent Architecture &amp; Logs
+        </button>
+        <button class="nav-item" data-view="ppl">
+          <span class="nav-dot"></span> PPL Report &amp; Viva Guide
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="loop-pill">
+          <span class="pulse-dot"></span>
+          Closed-Loop Agents Active
+        </div>
+        <div class="footer-note">Req &rarr; WBS/CPM &rarr; Alloc &rarr; Monitor &rarr; Replan</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="topbar-eyebrow" id="projectDomainBadge">AI/ML Platform</div>
+          <h1 class="topbar-title" id="projectTitle">Loading Project...</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-outline" id="btnAdvanceDay" title="Simulate 2 days of sprint execution">
+            &#9654; Advance Sprint (+2d)
+          </button>
+          <button class="btn btn-warning" id="btnInjectBlocker" title="Simulate a critical blocker to test autonomous detection">
+            &#9888; Inject Blocker
+          </button>
+          <button class="btn btn-primary" id="btnReplan" title="Run Autonomous ReplanAgent">
+            &#10227; Autonomous Re-Plan
+          </button>
+          <button class="btn btn-ghost" id="btnExport" title="Download PPL Project Report &amp; Viva Guide as PDF">
+            &#8681; Export PDF
+          </button>
+        </div>
+      </header>
+
+      <div id="toastBanner" class="toast hidden"></div>
+
+      <!-- View Containers -->
+      <section id="view-dashboard" class="view active"></section>
+      <section id="view-generator" class="view"></section>
+      <section id="view-kanban" class="view"></section>
+      <section id="view-gantt" class="view"></section>
+      <section id="view-agents" class="view"></section>
+      <section id="view-ppl" class="view"></section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

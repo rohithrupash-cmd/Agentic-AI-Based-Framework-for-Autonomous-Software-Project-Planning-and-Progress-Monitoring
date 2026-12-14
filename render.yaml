@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: agentic-ai-project-planner
+    runtime: python
+    buildCommand: ""
+    startCommand: python -u -m backend.server
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
